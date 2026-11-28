@@ -1,6 +1,6 @@
 {
   "name": "@imqueue/job",
-  "version": "3.3.6",
+  "version": "3.3.7",
   "description": "Simple job queue",
   "keywords": [
     "message-queue",
